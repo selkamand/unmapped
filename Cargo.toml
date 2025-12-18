@@ -1,0 +1,10 @@
+[package]
+name = "unmapped"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+log = "0.4.29"
+rust-htslib = "0.51.0"
+thiserror = "2.0.17"
